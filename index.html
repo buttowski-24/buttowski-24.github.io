@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sathish S – Automation Engineer, Digital Publishing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f8fa; --ink:#14202b; --muted:#52606d; --rule:#d3dbe2; --accent:#0e6a6e;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --sans:"Work Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#10171d; --ink:#e7edf2; --muted:#9aa8b4; --rule:#2a3641; --accent:#5ec4c8; color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#10171d; --ink:#e7edf2; --muted:#9aa8b4; --rule:#2a3641; --accent:#5ec4c8; color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+main{max-width:40rem;margin:0 auto;padding:4rem 1.25rem 5rem}
+h1,h2,h3{font-family:var(--serif);line-height:1.25;margin:0}
+h1{font-size:2.6rem;font-weight:700;letter-spacing:-.02em}
+h2{font-size:1.35rem;font-weight:600;margin:3.5rem 0 1.25rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h3{font-size:1.05rem;font-weight:600;margin:0 0 .2rem}
+p{margin:0 0 1rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.lede{font-size:1.25rem;line-height:1.55;margin:1rem 0 1.25rem}
+.meta{font-family:var(--sans);font-size:.95rem;color:var(--muted);margin:0}
+.links{font-family:var(--sans);font-size:.95rem;display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin:1.25rem 0 0}
+.work{margin:0 0 1.5rem}
+.work p{margin:0;color:var(--muted)}
+.also{margin:0;padding-left:1.1rem}
+.also li{margin:0 0 .4rem}
+.job{display:grid;grid-template-columns:9.5rem 1fr;gap:.25rem 1.5rem;margin:0 0 1.75rem}
+.job .when{font-family:var(--sans);font-size:.9rem;color:var(--muted);padding-top:.2rem}
+.job p{margin:0 0 .5rem}
+.job ul{margin:0;padding-left:1.1rem}
+.job li{margin:0 0 .35rem}
+dl{margin:0;display:grid;grid-template-columns:9.5rem 1fr;gap:.6rem 1.5rem}
+dt{font-family:var(--sans);font-size:.9rem;color:var(--muted);padding-top:.2rem}
+dd{margin:0}
+@media (max-width:34rem){
+  h1{font-size:2.1rem}
+  .job,dl{grid-template-columns:1fr}
+  .job .when,dt{padding-top:0}
+  dd{margin-bottom:.4rem}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Sathish S</h1>
+    <p class="lede">I build the tools that take manual work out of publishing production: InDesign scripts, XML validation, and document pipelines.</p>
+    <p class="meta">Automation engineer in digital publishing, 12+ years. Based in Chennai, India.</p>
+    <p class="links">
+      <a href="mailto:sathish1441994@gmail.com">sathish1441994@gmail.com</a>
+      <a href="https://github.com/buttowski-24">github.com/buttowski-24</a>
+    </p>
+  </header>
+
+  <section aria-labelledby="about">
+    <h2 id="about">About</h2>
+    <p>I started as an eBook editor, moved into InDesign composition, and for the past several years I’ve been automating the work I used to do by hand. I’m strongest in InDesign scripting with ExtendScript and in XML/XPath-based validation of large documents, and I work directly with production teams to find the tasks worth automating.</p>
+  </section>
+
+  <section aria-labelledby="work">
+    <h2 id="work">Selected work</h2>
+
+    <div class="work">
+      <h3>Faster note validation on large books</h3>
+      <p>Footnote, chapter endnote and book endnote checks compared every note against the whole document with XPath. I moved them to in-memory processing, cutting run time on 300–400 page books from 15–20 minutes to under 5.</p>
+    </div>
+
+    <div class="work">
+      <h3>Word to InDesign auto-pagination</h3>
+      <p>Imports Word files into InDesign templates for journal articles: text cleanup and formatting, tables, floating tables and figures, master pages and image resizing. 30–40 pages take under 3 minutes, against 1–1.5 hours by hand.</p>
+    </div>
+
+    <div class="work">
+      <h3>Galley PDFs from InDesign XML</h3>
+      <p>Generates galley PDFs from InDesign XML, handling XML import, image import and resizing, and table processing in one run.</p>
+    </div>
+
+    <div class="work">
+      <h3>TOC hyperlinks in the web PDF tool</h3>
+      <p>Production kept reporting broken TOC links because layouts varied. I collected real samples and extended the script to cover each style, which cut those support requests by about 60%.</p>
+    </div>
+
+    <div class="work">
+      <h3>EPS to RGB conversion</h3>
+      <p>A Python tool that sorts EPS files into raster and line art, then routes each to Photoshop or Illustrator for conversion. About 40% faster, across 300+ files per batch.</p>
+    </div>
+
+    <div class="work">
+      <h3>Image alt-text pipeline (personal project)</h3>
+      <p>Generates alt-text and keywords for images with the Gemma 3 multimodal model running locally through Ollama, and saves them as JSON for accessibility and metadata. Built with Python.</p>
+    </div>
+
+    <p>Also built:</p>
+    <ul class="also">
+      <li>Image position index: reports each image’s page and where it sits on the page, from geometric bounds.</li>
+      <li>Chapter-wise word and character counts from InDesign documents, for project managers to share with customers.</li>
+      <li>Spanish-to-English content migration tool using pattern matching between versions.</li>
+      <li>Art Repository, an internal web portal (HTML, CSS, Node.js, Python) for browsing images alongside project PDFs.</li>
+      <li>EPUB post-cleanup tool in Python for XHTML and OPF files.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+
+    <div class="job">
+      <div class="when">Nov 2025 – present</div>
+      <div>
+        <h3>Programmer, Integra Software Services</h3>
+        <p>Automation tools for publishing production, including the work above.</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">May 2019 – Nov 2025</div>
+      <div>
+        <h3>Automation Developer, Six Red Marbles</h3>
+        <ul>
+          <li>Moved from Senior Composer into automation, saving 30% of manual layout effort with InDesign scripts.</li>
+          <li>Built reusable layout scripts and handled premium support tickets within a 12-hour SLA.</li>
+          <li>Mentored a production team member into a structured automation role.</li>
+          <li>Acted as the direct contact for stakeholders on requirements, status and tool reviews.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">May 2017 – May 2019</div>
+      <div>
+        <h3>InDesign Template Developer, Amnet Systems</h3>
+        <p>Built production-ready templates for academic and journal content and piloted scalable eBook projects.</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Jul 2014 – May 2017</div>
+      <div>
+        <h3>Pre-Editor and InDesign Composer, Transforma</h3>
+        <p>Composed educational books and journals to client specifications.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl>
+      <dt>Languages</dt>
+      <dd>JavaScript, ExtendScript, AppleScript, XML, XPath, HTML, CSS, Node.js, Python. Learning C++ for the InDesign SDK.</dd>
+      <dt>Tools</dt>
+      <dd>Adobe InDesign, Illustrator, Photoshop, Acrobat</dd>
+      <dt>Practice</dt>
+      <dd>Scripting, automation, template development, code review, issue resolution</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <p>B.Sc. Mathematics, Loyola College, Chennai, 2014.</p>
+    <p class="meta">Languages: English, Telugu, Tamil.</p>
+  </section>
+</main>
+</body>
+</html>
